@@ -1,0 +1,21 @@
+# Lists, maps, for loops and user input
+let cart = [
+    {"item": "rice", "price": 3.5, "count": 2},
+    {"item": "beans", "price": 2, "count": 3},
+]
+
+fn total(items) {
+    let sum = 0
+    for x in items {
+        sum = sum + x.price * x.count
+    }
+    return sum
+}
+
+for x in cart {
+    print x.count, "x", x.item
+}
+print "Total:", total(cart)
+
+let name = input("Your name? ")
+if name { print "Thanks, " + name + "!" }

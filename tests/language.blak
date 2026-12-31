@@ -1,0 +1,21 @@
+let fs = []
+for i in range(3) { push(fs, fn() { return i }) }
+print fs[0](), fs[2](), fs[-1]()
+let m = {"a": 1}
+m.b = [1, 2]
+m.b[0] = 9
+print m, keys(m), m.zzz, m == {"b": [9,2], "a": 1}
+remove(m, "a")
+print len(m), -7 % 3, 0.1 + 0.2, not 1 == 2, 10 / 4
+fn f() { for i in range(10) { if i == 3 { continue } if i == 5 { return i } } }
+print f(), sort([3,1,2]), join(split("a,b", ","), "-"), "héllo"[1], len("héllo")
+let i = 0
+while true { i = i + 1
+ if i > 4 { break } }
+print i
+let y = (1 +
+  2)
+print y
+-3
+{ let y = 5; print y }
+print y

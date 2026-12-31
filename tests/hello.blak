@@ -1,0 +1,33 @@
+# Variables and text
+let name = "world";
+print "Hello, " + name + "!";
+
+# Functions that call themselves
+fn fib(n) {
+    if n < 2 { return n; }
+    return fib(n - 1) + fib(n - 2);
+}
+print "fib(15) = " + fib(15);
+
+# Loops and conditions
+let i = 1;
+while i <= 15 {
+    if i % 15 == 0 { print "FizzBuzz"; }
+    else if i % 5 == 0 { print "Buzz"; }
+    else if i % 3 == 0 { print "Fizz"; }
+    else { print i; }
+    i = i + 1;
+}
+
+# Functions that remember variables (closures)
+fn counter() {
+    let count = 0;
+    fn next() {
+        count = count + 1;
+        return count;
+    }
+    return next;
+}
+let tick = counter();
+tick();
+print "ticks: " + tick();
